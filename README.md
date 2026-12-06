@@ -1,4 +1,4 @@
-# Pixel Perfect Clone
+# Pixel Perfect Clone Coaching Site
 
 Implement exactly the screenshot and nothing else.
 
